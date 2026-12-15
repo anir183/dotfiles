@@ -132,6 +132,7 @@ window-rule { // floating
 	match app-id=r#"^org\.gnome\.Nautilus$"#
 	match app-id=r#"^org\.gnome\.Calculator$"#
 	match app-id="app.zen_browser.zen" title="^$"
+	match app-id="app.zen_browser.zen" title="^.*Little Zen$"
 	match app-id=r#"firefox$"# title="^Picture-in-Picture$"
 	match app-id="app.zen_browser.zen" title="^Picture-in-Picture$"
 	match app-id="jetbrains-idea" title="^Welcome to IntelliJ IDEA$"
