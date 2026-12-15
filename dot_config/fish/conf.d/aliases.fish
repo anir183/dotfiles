@@ -3,7 +3,6 @@
 alias vim nvim
 alias vimdiff "nvim -d"
 
-alias neovide Neovide.AppImage
-alias neo Neovide.AppImage
+alias neo "~/.local/bin/neovide"
 
 alias zel sess_zellij

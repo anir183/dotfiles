@@ -8,10 +8,8 @@ abbr -a etree "eza -F --tree"
 abbr -a etrea "eza -F -a --tree"
 
 #[[ git ]]
-abbr -a ga "git add"
-abbr -a gs "git status"
-abbr -a gcom "git commit -m \""
-abbr -a gr "git --git-dir=repo.git"
+abbr -a glog "git log --oneline --decorate"
+abbr -a glogg "git log --oneline --graph --decorate"
 abbr -a grit "git --git-dir=repo.git"
 
 #[[ lazygit ]]
