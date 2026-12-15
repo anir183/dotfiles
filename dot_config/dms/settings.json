@@ -312,6 +312,7 @@
       "showOnLastDisplay": false,
       "position": 1,
       "mode": "compact",
+      "middleClickAction": "close",
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
@@ -412,7 +413,8 @@
         "showAnalogSeconds": true,
         "autoPosition": false,
         "colorMode": "default",
-        "customColor": "#ffffff"
+        "customColor": "#ffffff",
+        "fontFamily": "Unbounded ExtraBold"
       }
     },
     {
@@ -465,40 +467,6 @@
       }
     },
     {
-      "id": "lw_1793111214281_r0udwyc84",
-      "widgetType": "systemMonitor",
-      "name": "System Monitor",
-      "enabled": true,
-      "config": {
-        "syncPositionAcrossScreens": true,
-        "showHeader": true,
-        "transparency": 1,
-        "colorMode": "primary",
-        "customColor": "#ffffff",
-        "showCpu": true,
-        "showCpuGraph": true,
-        "showCpuTemp": true,
-        "showGpuTemp": true,
-        "gpuPciId": "10de:25ac",
-        "showMemory": true,
-        "showMemoryGraph": true,
-        "showNetwork": true,
-        "showNetworkGraph": true,
-        "showDisk": true,
-        "showTopProcesses": true,
-        "topProcessCount": 10,
-        "topProcessSortBy": "cpu",
-        "layoutMode": "auto",
-        "graphInterval": 600,
-        "displayPreferences": [
-          {
-            "name": "eDP-1",
-            "model": "0x1560"
-          }
-        ]
-      }
-    },
-    {
       "id": "lw_1793111261871_5hnas7l7l",
       "widgetType": "lockPower",
       "name": "Power",
@@ -531,6 +499,40 @@
         "colorMode": "default",
         "customColor": "#ffffff"
       }
+    },
+    {
+      "id": "lw_1795671556226_o4n4wo4s0",
+      "widgetType": "systemMonitor",
+      "name": "System Monitor",
+      "enabled": true,
+      "config": {
+        "syncPositionAcrossScreens": true,
+        "showHeader": true,
+        "transparency": 0.9,
+        "colorMode": "primary",
+        "customColor": "#ffffff",
+        "showCpu": true,
+        "showCpuGraph": true,
+        "showCpuTemp": true,
+        "showGpuTemp": true,
+        "gpuPciId": "10de:25ac",
+        "showMemory": true,
+        "showMemoryGraph": true,
+        "showNetwork": true,
+        "showNetworkGraph": true,
+        "showDisk": true,
+        "showTopProcesses": true,
+        "topProcessCount": 10,
+        "topProcessSortBy": "cpu",
+        "layoutMode": "auto",
+        "graphInterval": 60,
+        "displayPreferences": [
+          {
+            "name": "eDP-1",
+            "model": "0x1560"
+          }
+        ]
+      }
     }
   ],
   "greeterWidgetInstances": [
@@ -556,7 +558,8 @@
         "showAnalogSeconds": true,
         "autoPosition": false,
         "colorMode": "default",
-        "customColor": "#ffffff"
+        "customColor": "#ffffff",
+        "fontFamily": "Unbounded ExtraBold"
       }
     },
     {
@@ -639,5 +642,6 @@
       }
     }
   ],
-  "lockScreenShowPowerActions": true
+  "lockScreenShowPowerActions": true,
+  "bluetoothMprisEnabled": true
 }
