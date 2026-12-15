@@ -12,7 +12,15 @@ M.lsps = {
     jdtls = {},
     fish_lsp = {},
     clangd = {},
-    basedpyright = {},
+    basedpyright = {
+        settings = {
+            basedpyright = {
+                analysis = {
+                    diagnosticMode = "workspace",
+                },
+            },
+        },
+    },
     tailwindcss = {},
     emmet_language_server = {},
     css_variables = {},
